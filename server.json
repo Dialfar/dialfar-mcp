@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dialfar/mcp",
+  "title": "Dialfar",
+  "description": "Price any international call, find numbers that work from abroad, and call from the chat.",
+  "repository": {
+    "url": "https://github.com/Dialfar/dialfar-mcp",
+    "source": "github"
+  },
+  "version": "1.2.1",
+  "websiteUrl": "https://docs.dialfar.com/mcp",
+  "icons": [
+    {
+      "src": "https://dialfar.com/brand/dialfar-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://dialfar.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dialfar.com/api/mcp"
+    }
+  ]
+}
