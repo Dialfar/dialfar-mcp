@@ -1,5 +1,7 @@
 # Dialfar MCP server
 
+[![MCP Badge](https://lobehub.com/badge/mcp/dialfar-dialfar-mcp)](https://lobehub.com/mcp/dialfar-dialfar-mcp)
+
 [Dialfar](https://dialfar.com) lets you call mobiles and landlines abroad from your browser, paid from prepaid credit. Its MCP server gives Claude, ChatGPT, Cursor, Codex and any other MCP client what they need to prepare a call: the price of any number, whether it can be reached from abroad, the number a bank or an airline publishes for callers abroad, and your Dialfar account. It has [16 tools](https://docs.dialfar.com/mcp/tools).
 
 This repository holds the setup guide and the server's [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.dialfar) entry. Dialfar hosts the server itself, so there is nothing to install or run.
