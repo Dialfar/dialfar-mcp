@@ -52,6 +52,15 @@ codex mcp add dialfar --url https://dialfar.com/api/mcp
 codex mcp login dialfar   # only if the sign-in didn't open
 ```
 
+### OpenClaw
+
+```bash
+openclaw mcp add dialfar --url https://dialfar.com/api/mcp --transport streamable-http --auth oauth
+openclaw mcp login dialfar
+```
+
+To use an API key instead, install the [Dialfar skill](https://github.com/Dialfar/openclaw-skill).
+
 Gemini CLI, Windsurf and other clients are in the [docs](https://docs.dialfar.com/mcp#other-clients).
 
 ## With an API key
